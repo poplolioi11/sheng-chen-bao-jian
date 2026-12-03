@@ -1,7 +1,7 @@
 {
   "cff-version": "1.2.0",
   "type": "dataset",
-  "title": "升沉寶鑑（DRS 428685410） / Sheng chen bao jian: Transcription Dataset",
+  "title": "升沉寶鑑(哈佛燕京圖書館 DRS 428685410,古籍印本)轉錄 / Sheng chen bao jian: Transcription",
   "message": "If you use this dataset, cite this version and the source copy.",
   "version": "0.2.0",
   "date-released": "2026-11-24",
@@ -16,6 +16,12 @@
   "repository-code": "https://github.com/poplolioi11/sheng-chen-bao-jian",
   "abstract": "Sheng chen bao jian (Mirror of Progress & Ruin, as annotated on the cover) is a one-volume late Qing Chinese Christian tract by Xiu Huayang (Francis Huberty James). The source edition was printed in Jinan Prefecture, Shandong, in 1890. The work opens with dying in peace, responding gratefully to God’s grace, and cultivating true blessings. It treats the rewarding of good and the punishment of evil as evidence of the Way of Heaven, then discusses God’s power, knowledge, justice, and benevolence. The closing section cites the Book of Documents and the Book of Changes and draws on Chinese and Western writings to make the author’s case about the Way of Heaven. The tract shows how late Qing Christian writers in Chinese could use the vocabulary of the classics to discuss faith, moral conduct, and human destiny.\n\nThis dataset uses 34 fixed images from Harvard-Yenching Library DRS 428685410. The main text is transcribed from 27 pages. The AI-reviewed JSON, TXT and TEI transcription retains 125 unresolved comparison items. A further 1 reading(s) flagged in supplemental review remain open. Full human collation is outstanding.",
   "keywords": [
+    "宗教史",
+    "History of Religion",
+    "漢語基督教文獻",
+    "Chinese Christian Literature",
+    "近代宗教出版",
+    "Modern Religious Publishing",
     "安然辭世",
     "Dying in peace",
     "敬酬帝恩",
@@ -31,7 +37,18 @@
     "全仁",
     "Perfect benevolence",
     "諸書為天道之證",
-    "Books as evidence of the Way of Heaven"
+    "Books as evidence of the Way of Heaven",
+    "宗教哲學",
+    "Philosophy of religion",
+    "Chinese Christian tracts",
+    "華文基督教小冊",
+    "Missionary printing",
+    "傳教出版",
+    "Late Qing Christianity",
+    "晚清基督教",
+    "Confucianism and Christianity",
+    "儒家與基督宗教",
+    "傳教印刷"
   ],
   "doi": "10.5281/zenodo.24487073",
   "identifiers": [

@@ -1,4 +1,4 @@
-# 升沉寶鑑（DRS 428685410） / Sheng chen bao jian: Transcription Dataset
+# 升沉寶鑑(哈佛燕京圖書館 DRS 428685410,古籍印本)轉錄 / Sheng chen bao jian: Transcription
 
 底本為哈佛燕京圖書館藏本 DRS 428685410，索書號 RAREB TA 1980.2/2470.4。內題葉並列光緒十六年與西曆一千八百九十年，刊記為山東濟南府藏板。 [館目](https://id.lib.harvard.edu/alma/990094320560203941/catalog) · [固定掃描](https://commons.wikimedia.org/w/index.php?oldid=1293876346) · [館藏 IIIF](https://iiif.lib.harvard.edu/manifests/view/drs:428685410)
 
@@ -34,3 +34,13 @@ The two independent readings used the same fixed source images. Claude produced 
 曲宸宇（Chu, Chen-Yu）。2026。升沉寶鑑（DRS 428685410） / Sheng chen bao jian: Transcription Dataset。v0.2.0。資料集。 [固定發行](https://github.com/poplolioi11/sheng-chen-bao-jian/releases/tag/v0.2.0) · [ORCID](https://orcid.org/0009-0003-9738-6914) · [版本 DOI](https://doi.org/10.5281/zenodo.24487073) · [系列 DOI](https://doi.org/10.5281/zenodo.24487072)
 
 `PACKAGE-SHA256SUMS.txt` 對應固定 v0.2.0 發行包。此頁與引用檔在 GitHub `main` 補列經公開讀回核對的 Zenodo DOI。
+
+<!-- ancient-archive-citation:start -->
+
+## 版本與封存
+
+固定版 v0.2.0 收錄 34 幅的 AI 輔助轉錄及逐項校讀紀錄。
+
+檔案完整性請依 [v0.2.0 固定發行包](https://github.com/poplolioi11/sheng-chen-bao-jian/releases/tag/v0.2.0) 內附的校驗清單核對。
+
+<!-- ancient-archive-citation:end -->
